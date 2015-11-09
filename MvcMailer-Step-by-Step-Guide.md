@@ -538,3 +538,6 @@ https://github.com/smsohan/MvcMailer/issues/37
 http://stackoverflow.com/questions/10241797/error-scaffolding-with-mvcmailer-in-mvc-4
 
 for issues and solutions that seem fairly common.
+
+
+[Online MVC 4 Training](http://wisenitsolutions.com/IT-Courses/MVC-Training)
